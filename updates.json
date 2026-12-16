@@ -24,8 +24,8 @@
     },
     "0NE": {
       "windows-x64": {
-        "version": "0.1.1",
-        "sha256": "7e6d785f8232cd71effe4be20cd951639e796d2445b5a711b156ad152fee4b74"
+        "version": "0.1.2",
+        "sha256": "10b4d81e67e26fa185efc815381ab782def101922376446cdae49db40e9e1aa3"
       }
     }
   }
