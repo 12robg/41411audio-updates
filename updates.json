@@ -12,10 +12,15 @@
     },
     "AUTOF1LTER": {
       "windows-x64": {
-        "version": "0.1.12",
-        "sha256": "58c719001065ff2fdbc86c8e6e2e61480fcd8ddec335bcbd36f2fec9af523f21"
+        "version": "0.1.13",
+        "sha256": "010045341c1ec5fa301b43f4cf7120807585227d4487e3f557821bc64bfec1c3"
+      }
+    },
+    "QUADR0": {
+      "windows-x64": {
+        "version": "0.1.28",
+        "sha256": "13d33341d94d5761080697a1cca56f6a27dcd22c65901b9bca5740811d728527"
       }
     }
   }
 }
-
