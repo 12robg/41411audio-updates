@@ -18,8 +18,8 @@
     },
     "QUADR0": {
       "windows-x64": {
-        "version": "0.1.29",
-        "sha256": "5d5a6bc5cda5d16fab4ba3ac5b6e86851705c9241d1772f0362ead2d5bba7ca6"
+        "version": "0.1.30",
+        "sha256": "6bd649bafc3bc602ee6e9e16a5f8a0be43f267efaa9cc05230ebab99dfa19c70"
       }
     }
   }
