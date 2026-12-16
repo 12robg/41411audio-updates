@@ -3,8 +3,8 @@
   "products": {
     "D3LAY": {
       "windows-x64": {
-        "version": "0.1.8",
-        "sha256": "2e01489c4c47ac7bf56c50df7ec3b5d3f2e3d29c22b417d461cc14a429dc4cb7"
+        "version": "0.1.9",
+        "sha256": "dfdc881faa704b92887f7c278373798de2b71e1290ffb5e992ebdb8b78c7b1f7"
       }
     },
     "REV3RB": {
