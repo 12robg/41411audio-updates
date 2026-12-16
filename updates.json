@@ -2,7 +2,10 @@
   "schema": 1,
   "products": {
     "D3LAY": {
-      "windows-x64": null
+      "windows-x64": {
+        "version": "0.1.4",
+        "sha256": "90f70220e642b8246f8ff6d67689424559e90a8009926aa109aa1ec8881329ac"
+      }
     },
     "REV3RB": {
       "windows-x64": null
