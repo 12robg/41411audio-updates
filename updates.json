@@ -3,29 +3,32 @@
   "products": {
     "D3LAY": {
       "windows-x64": {
-        "version": "0.1.9",
-        "sha256": "dfdc881faa704b92887f7c278373798de2b71e1290ffb5e992ebdb8b78c7b1f7"
+        "version": "0.1.10",
+        "sha256": "9d3a965cd72e19228f64687bbd49f740fdbb78fb98b7fbbda81a7ab261f81e73"
       }
     },
     "REV3RB": {
-      "windows-x64": null
+      "windows-x64": {
+        "version": "0.1.4",
+        "sha256": "a4655d646dacfec1e508e4bf03714cc2590f4eaea4020036b2e9663df61ee242"
+      }
     },
     "AUTOF1LTER": {
       "windows-x64": {
-        "version": "0.1.13",
-        "sha256": "010045341c1ec5fa301b43f4cf7120807585227d4487e3f557821bc64bfec1c3"
+        "version": "0.1.14",
+        "sha256": "12147fa21955b6f746739df67354192379387dd04b4682f60ea62acc9467ba45"
       }
     },
     "QUADR0": {
       "windows-x64": {
-        "version": "0.1.38",
-        "sha256": "7d44801e42b3678d206d5ef04fdc962e7c4e7227b31175c1025a8c0ec88724ce"
+        "version": "0.1.40",
+        "sha256": "51f9345fe9e367ce054f154a2ddef21867483269cdb30e15d720e924cda5d4b3"
       }
     },
     "0NE": {
       "windows-x64": {
-        "version": "0.1.2",
-        "sha256": "10b4d81e67e26fa185efc815381ab782def101922376446cdae49db40e9e1aa3"
+        "version": "0.1.4",
+        "sha256": "fe667b41a520e17aae589cfb203eb587dd266c23f746a41b841bf97f624a0e0d"
       }
     }
   }
