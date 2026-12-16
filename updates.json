@@ -9,6 +9,12 @@
     },
     "REV3RB": {
       "windows-x64": null
+    },
+    "AUTOF1LTER": {
+      "windows-x64": {
+        "version": "0.1.11",
+        "sha256": "7ce4d961b4632893f7b57fce60ce58ad40efbafe4c8aa52ffb86e2640edfcbad"
+      }
     }
   }
 }
