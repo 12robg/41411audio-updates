@@ -21,14 +21,14 @@
     },
     "QUADR0": {
       "windows-x64": {
-        "version": "0.1.42",
-        "sha256": "7b6272473b5b6f3b45c486a42c375c3afcda89b2b3c742f1d6b220d65fb65c71"
+        "version": "0.5.3",
+        "sha256": "4be4c2cf120c3617150d5dd2cf06a8241a35482031835e824103a3f41848bf04"
       }
     },
     "0NE": {
       "windows-x64": {
-        "version": "0.1.6",
-        "sha256": "d87ee520c3175db0301879e656d725a1baf197cc91bc324a65a6e9198482e700"
+        "version": "0.1.7",
+        "sha256": "e5c75f148f2756aedc5bdd37c57ed83aa51afe7f30b5a8a2ce350842f07f95ce"
       }
     }
   }
